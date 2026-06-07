@@ -1,0 +1,10 @@
+Body{
+background-image: linear-gradient(blue,lightBlue);
+}
+.card{
+background-color: rgb(155 ,155 ,226);
+border-radius: 10px;
+width: 300px;
+display: flex
+Flex-direction: column
+}
